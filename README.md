@@ -16,7 +16,7 @@ The application features a **Dashboard-First architecture**, prioritizing the ca
 
 ##  Live Deployment
 The application is hosted and fully functional at the following URL:
-🔗 **[https://leonelcoello.github.io/TA08_CALCULADORA-ENERGETICA/index.html](https://leonelcoello.github.io/TA08_CALCULADORA-ENERGETICA/index.html)**
+🔗 **[https://leonelcoello.github.io/TA08_CALCULADORA-ENERGETICA/index.html](https://leonelcoello.github.io/PROYECTO_CALCULADORA-ENERGETICA/about.html)**
 
 ---
 
