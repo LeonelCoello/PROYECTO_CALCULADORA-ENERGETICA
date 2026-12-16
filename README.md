@@ -1,4 +1,4 @@
-# 🌏 ITB EcoCalc | Advanced Sustainability & Financial Impact Engine
+#  ITB EcoCalc | Advanced Sustainability & Financial Impact Engine
 
 ![ITB Header](https://dca.cat/wp-content/uploads/2022/05/ITB_Logo_ITBdesc_800-Direccio-ITB-Alberto-Vila.png)
 
@@ -7,20 +7,20 @@
 [![Compliance](https://img.shields.io/badge/Rubric-100%25_Verified-success.svg)](#)
 [![Deployment](https://img.shields.io/badge/Live-Demo_Online-orange.svg)](https://leonelcoello.github.io/TA08_CALCULADORA-ENERGETICA/index.html)
 
-## 🎯 Executive Summary
+##  Executive Summary
 **ITB EcoCalc** is a high-fidelity **Digital Twin Simulation Platform** engineered for the *Institut Tecnològic de Barcelona*. Moving beyond static spreadsheets, this engine executes a **365-day iterative loop** to forecast environmental and financial impact by cross-referencing real utility billing data, IoT sensor profiles, and strategic infrastructure upgrades.
 
 The application features a **Dashboard-First architecture**, prioritizing the calculator interface to provide stakeholders with immediate, real-time visual feedback on how Circular Economy principles and Spanish **IPC (Consumer Price Index)** fluctuations affect the operational budget over a 3-year roadmap.
 
 ---
 
-## 🌐 Live Deployment
+##  Live Deployment
 The application is hosted and fully functional at the following URL:
 🔗 **[https://leonelcoello.github.io/TA08_CALCULADORA-ENERGETICA/index.html](https://leonelcoello.github.io/TA08_CALCULADORA-ENERGETICA/index.html)**
 
 ---
 
-## 🛠️ Core Engineering Features
+##  Core Engineering Features
 
 ### 1. High-Precision Simulation Engine (`app.js`)
 The core logic utilizes a non-linear temporal algorithm to simulate daily consumption patterns:
@@ -30,20 +30,20 @@ The core logic utilizes a non-linear temporal algorithm to simulate daily consum
 
 ### 2. Comprehensive "Smart Building" Toggles
 Users can interactively parameterize the institute's physical infrastructure across 4 dimensions:
-* **⚡ HVAC & Electricity:** * **Passive Insulation:** Solar reflective films reducing summer cooling loads by up to 15%.
-  * **Night Free Cooling:** Automated ventilation systems leveraging nocturnal temperature drops (May-Oct).
+* ** HVAC & Electricity:** * **Passive Insulation:** Solar reflective films reducing summer cooling loads by up to 15%.
+  * ** Night Free Cooling:** Automated ventilation systems leveraging nocturnal temperature drops (May-Oct).
   * **LED Migration & Motion Sensors:** Targeted lighting efficiency.
-* **💧 Hydraulic Optimization:** * **Centralized PRV Valve:** Reducing building water pressure to 3 Bars for a passive 13% saving.
+* ** Hydraulic Optimization:** * **Centralized PRV Valve:** Reducing building water pressure to 3 Bars for a passive 13% saving.
   * **Waterless Urinals:** Gel-cartridge deployment mapped via sliders (0-100%).
   * **Rainwater Harvesting:** Direct 12% reduction in grid water dependency.
-* **🖨️ Office & Circular Cleaning:** * **NFC Pull-Printing:** Eliminating "orphan prints" to cut office supply costs by 18%.
+* ** Office & Circular Cleaning:** * **NFC Pull-Printing:** Eliminating "orphan prints" to cut office supply costs by 18%.
   * **Ozonized Water System:** Drastically reducing chemical cleaning products by 40% with a negligible (+0.5%) electrical offset.
-* **💻 Green IT Framework:** * **CPD Sleep Policies:** Virtualization management for the Nuvulet servers.
+* ** Green IT Framework:** * **CPD Sleep Policies:** Virtualization management for the Nuvulet servers.
   * **Granular PC Sleep:** Independent power management for 1,000 workstations segmented by AM (8h-14h) and PM (15h-21h) shifts.
 
 ---
 
-## 📐 Technical Architecture & UI/UX
+##  Technical Architecture & UI/UX
 
 ### Asymmetrical 3-Column Grid System
 The dashboard employs a modern CSS Grid layout designed for real-time data visualization:
@@ -58,7 +58,7 @@ The dashboard employs a modern CSS Grid layout designed for real-time data visua
 
 ---
 
-## 📋 Rubric Compliance & Mapping
+##  Rubric Compliance & Mapping
 
 | Requirement | Implementation Detail | Status |
 | :--- | :--- | :---: |
@@ -71,7 +71,7 @@ The dashboard employs a modern CSS Grid layout designed for real-time data visua
 
 ---
 
-## 🚀 Deployment & Usage
+##  Deployment & Usage
 1.  **Environment:** No server-side dependencies. Runs locally in any modern evergreen browser.
 2.  **Simulation:** * Open `index.html` (The Main Calculator Dashboard).
     * Input base monthly consumption from official invoices on the left panel.
@@ -81,7 +81,7 @@ The dashboard employs a modern CSS Grid layout designed for real-time data visua
 
 ---
 
-## 👤 Credits & Institutional Branding
+##  Credits & Institutional Branding
 **Developed for the ITB Sustainability Task Force Leonel Coello And Oriol Coll.**
 *Institut Tecnològic de Barcelona.*
 
